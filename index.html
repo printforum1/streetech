@@ -183,16 +183,6 @@ h2{font-size:clamp(31px,4.6vw,54px);line-height:1.08;letter-spacing:-.015em;font
   .power-text p{font-size:19px}
 }
 
-/* industries */
-.cards{display:grid;gap:16px;margin-top:clamp(30px,5vw,42px);align-items:stretch}
-.card{background:var(--white);border:1px solid var(--line-soft);border-radius:var(--radius);padding:clamp(22px,3vw,28px);
-  display:flex;flex-direction:column;align-items:flex-start;gap:9px;min-width:0;height:100%}
-.card .tag{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--plum);line-height:1.4}
-.card h3{font-size:23px;line-height:1.25;margin:0}
-.card p{color:var(--muted);margin:0}
-@media(min-width:640px){.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}}
-@media(min-width:1020px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
-
 /* process */
 .steps{display:grid;margin-top:clamp(28px,4vw,38px)}
 .step{display:grid;grid-template-columns:52px minmax(0,1fr);column-gap:16px;row-gap:8px;
@@ -272,7 +262,7 @@ footer{background:linear-gradient(180deg,var(--bg),var(--bg-deep));padding:clamp
   font-size:14.5px;line-height:1.35;padding:8px 0;overflow-wrap:break-word}
 .foot-col a:hover{color:var(--plum)}
 @media(min-width:900px){
-  .foot-grid{grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,44px)}
+  .foot-grid{grid-template-columns:minmax(0,1.6fr) repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,44px)}
   .foot-grid>div:first-child{grid-column:auto}
 }
 .big-logo{display:flex;align-items:center;gap:clamp(14px,3vw,36px);border-top:1px solid var(--line);
@@ -300,7 +290,6 @@ footer{background:linear-gradient(180deg,var(--bg),var(--bg-deep));padding:clamp
     <nav class="nav-links" aria-label="Main">
       <a href="#services">Services</a>
       <a href="#why">Why STREE</a>
-      <a href="#industries">Industries</a>
       <a href="#process">Process</a>
       <a href="#contact" class="btn">Get in touch ↗</a>
     </nav>
@@ -309,7 +298,6 @@ footer{background:linear-gradient(180deg,var(--bg),var(--bg-deep));padding:clamp
   <div class="wrap mobile-menu" id="mobileMenu">
     <a href="#services">Services</a>
     <a href="#why">Why STREE</a>
-    <a href="#industries">Industries</a>
     <a href="#process">Process</a>
     <a href="#contact">Contact us</a>
   </div>
@@ -350,7 +338,7 @@ footer{background:linear-gradient(180deg,var(--bg),var(--bg-deep));padding:clamp
   <section>
     <div class="wrap intro-grid">
       <div><a class="learn" href="#why">Learn more ↗</a></div>
-      <p class="big">STREE Technology helps organisations turn ideas into dependable digital products — combining software, cloud, AI and cybersecurity expertise to create measurable value across industries.</p>
+      <p class="big">STREE Technology helps organisations turn ideas into dependable digital products — combining software, cloud, AI and cybersecurity expertise to create measurable value for our clients.</p>
     </div>
   </section>
 
@@ -386,32 +374,9 @@ footer{background:linear-gradient(180deg,var(--bg),var(--bg-deep));padding:clamp
           </div>
           <div class="power-text">
             <p class="k" id="powerK">Diverse Expertise</p>
-            <p id="powerP">Our wide-ranging expertise addresses needs across various sectors, ensuring comprehensive solutions — from customer-facing platforms to the systems that keep operations running.</p>
+            <p id="powerP">Our wide-ranging expertise across software, cloud, AI and cybersecurity ensures comprehensive solutions — from customer-facing platforms to the systems that keep operations running.</p>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- INDUSTRIES -->
-  <section class="grey" id="industries">
-    <div class="wrap">
-      <p class="eyebrow">…Who we work with</p>
-      <h2>Technology for the industries we serve</h2>
-      <p class="sub">Practical technology for organisations of different sizes, shaped around how each sector works.</p>
-      <div class="cards">
-        <article class="card"><span class="tag">Education</span><h3>Learning platforms</h3>
-          <p>Classroom technology, student portals and e-learning tools that connect schools, teachers and parents.</p></article>
-        <article class="card"><span class="tag">Real Estate</span><h3>Property &amp; brokerage tech</h3>
-          <p>Listing portals, CRM, virtual tours and investor dashboards for developers and brokerages.</p></article>
-        <article class="card"><span class="tag">Food &amp; Beverage</span><h3>Hospitality systems</h3>
-          <p>Ordering, inventory and distribution tools for HORECA and foodservice operations across the GCC.</p></article>
-        <article class="card"><span class="tag">Retail &amp; E-commerce</span><h3>Stores that sell online</h3>
-          <p>Online shops, payments, loyalty and stock systems joined up with your physical locations.</p></article>
-        <article class="card"><span class="tag">Professional Services</span><h3>Back-office automation</h3>
-          <p>Workflow, document and reporting automation that removes repetitive manual work.</p></article>
-        <article class="card"><span class="tag">Startups &amp; SMEs</span><h3>From idea to launch</h3>
-          <p>MVP design and development with a clear path to scale — without hiring a full tech team first.</p></article>
       </div>
     </div>
   </section>
@@ -510,10 +475,6 @@ footer{background:linear-gradient(180deg,var(--bg),var(--bg-deep));padding:clamp
         <b>Services</b>
         <a href="#services">Software</a><a href="#services">Cloud</a><a href="#services">AI &amp; Data</a><a href="#services">Cybersecurity</a>
       </nav>
-      <nav class="foot-col" aria-label="Industries">
-        <b>Industries</b>
-        <a href="#industries">Education</a><a href="#industries">Real Estate</a><a href="#industries">Food &amp; Beverage</a>
-      </nav>
     </div>
 
     <div class="big-logo" aria-label="STREE Technology">
@@ -581,7 +542,7 @@ SERVICES.forEach(function(s,i){
 
 /* superpower tabs */
 var POWER=[
-  ["Diverse Expertise","Our wide-ranging expertise addresses needs across various sectors, ensuring comprehensive solutions — from customer-facing platforms to the systems that keep operations running."],
+  ["Diverse Expertise","Our wide-ranging expertise across software, cloud, AI and cybersecurity ensures comprehensive solutions — from customer-facing platforms to the systems that keep operations running."],
   ["Quality & Innovation","At the heart of our work is a commitment to quality, innovation, and excellence. For technology that means tested, documented, maintainable systems — not shortcuts you pay for later."],
   ["Sustainable Success","We aim for enduring success that benefits not just our clients and partners, but also the wider community — technology that keeps working, and keeps improving, long after launch day."]
 ];
